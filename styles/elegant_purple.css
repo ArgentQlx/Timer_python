@@ -1,0 +1,23 @@
+QWidget {
+    background-color: rgb(34, 22, 36);
+    color: rgb(248, 208, 225);
+    background-color: rgb(49, 23, 48);
+    font-family: Fixedsys;
+}
+
+.timerLabel {
+    font-size: 35px !important;
+    font-weight: bolder;
+}
+
+QDoubleSpinBox {
+    font-size: 20px;
+}
+
+QPushButton {
+    height: 25px;
+}
+
+QPushButton:hover {
+    background-color: rgb(233, 106, 201);
+}

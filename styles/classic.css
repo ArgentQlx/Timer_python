@@ -1,0 +1,15 @@
+QWidget {
+    font-family: sans-serif;
+}
+.timerLabel {
+    font-size: 35px;
+    font-weight: bolder;
+}
+
+QDoubleSpinBox {
+    font-size: 20px;
+}
+
+QPushButton {
+    height: 25px;
+}
